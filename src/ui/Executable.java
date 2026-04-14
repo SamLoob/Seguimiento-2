@@ -71,7 +71,7 @@ public class Executable {
 
     }
 
-    // Description: 
+    // Description: Ask the user for the data to register a flight and call the Controller class to create the Flight object 
     public void registerFlight() {
 
         reader.nextLine();
@@ -105,7 +105,7 @@ public class Executable {
 
     }
 
-    // Pending
+    // Description: Ask the user for the data to register a passanger in flight and call the Controller class to create the Passenger object 
     public void registerPassangerInFlight() {
 
         reader.nextLine();
